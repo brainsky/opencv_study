@@ -1,0 +1,25 @@
+# 编译产物（各平台自己生成，不要提交）
+build/
+cmake-build-*/
+out/
+
+# IDE / 编辑器本机配置
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
+
+# 运行时抓图 / 调试输出
+cap_*.png
+samples/out/
+
+# 旧的标定照片备份（太大，且 history 里有原版本即可）
+calib_images_old/
+
+# 标定棋盘格照片（只用于相机标定练习，体积较大，不放进 Git；需要时本地自己拍/拷贝）
+calib_images/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
