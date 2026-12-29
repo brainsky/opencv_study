@@ -104,5 +104,6 @@ macOS 第一次运行时会弹出摄像头授权请求，也可以到 **系统�
 ## 提交到 Git 的注意事项
 
 - `build/`、`.vscode/`、运行时抓图 `cap_*.png`、`calib_images_old/` 已在 [.gitignore](.gitignore) 中排除；
+- 标定棋盘格照片 `calib_images/` 约 6.6 MB，体积较大且只用于相机标定练习，也不放进 Git（本地文件保留，需要时自己拷贝）；
 - 不同系统的编译产物不能混用，克隆后请在本机重新配置、重新构建；
 - 本机摄像头相关路径和编号是跟着机器变的：Windows 上手机 DroidCam 在 `ar_drive_manual.cpp` 里写的是局域网 IP，Mac 上默认用 0 号内置摄像头。
